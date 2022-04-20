@@ -1,0 +1,73 @@
+## Week 1
+
+Om de opdracht goed uit te kunnen voeren, ben ik eerst gaan kijken naar hoe mensen die slecht kunnen zien een screen reader gebruiken. Alleen door dat te begrijpen, kan ik iets gaan ontwerpen wat Larissa goed kan gebruiken.
+
+### De screen reader
+
+Een screen reader leest als het ware voor wat er op een wat hij in de browser tegenkomt. Zo vertelt hij bijvoorbeeld hoeveel headers, links en formulieren er op een pagina te vinden zijn. Daarna kan de gebruiker door de pagina heen navigeren door de tab-toets, pijltjes, enter, escape etc. te gebruiken. Het is van groot belang dat je HTML semantisch correct is opgebouwd, zodat bijvoorbeeld de heading levels kloppen en iemand met een screen reader daar gemakkelijk door kan navigeren. 
+
+Daarbij is belangrijk om na te denken over ALT-teksten voor afbeeldingen. Is het van belang dat er bij een afbeelding een ALT-tekst staat, dus is de afbeelding belangrijk of is hij er alleen voor de vormgeving. Als de afbeelding van belang is dan is het ook belangrijk om een goede omschrijvende ALT-tekst toe te voegen, zodat iemand met een screen reader ook kan begrijpen wat er op de afbeelding te zien zou zijn. Als de afbeelding niet belangrijk is en er alleen is voor de vormgeving dan kan je het beste een lege ALT-tekst aan de afbeelding toevoegen (niet de ALT-teskt weglaten, want dan wordt de bestandsnaam van de afbeelding door de screen reader voorgelezen).
+
+Vandaag heb ik wel een kleine opzet gemaakt voor een heel eenvoudig trainingsschema. Dit heb ik gemaakt in een tabel waarbij is gebruik maak van scopes, omdat tabellen hierdoor met een screen reader beter leesbaar worden. Maar omdat ik nog niet weet hoe een trainingsschema van Larissa er normaal uit ziet, kan ik voor nu ook nog geen goed concept bedenken. Daarom stel ik een paar vragen op die ik aan Larissa wil stellen, waardoor het mij goed duidelijk wordt hoe een trainingsschema normaal in elkaar zit e.d.
+
+```html
+<table>
+        <caption>Trainingsschema voor 01-01-2022 tot en met 01-02-2022</caption>
+        <tr>
+            <th scope="col">Weken</th>
+            <th scope="col">Maandag</th>
+            <th scope="col">Dinsdag</th>
+            <th scope="col">Woensdag</th>
+            <th scope="col">Donderdag</th>
+            <th scope="col">Vrijdag</th>
+            <th scope="col">Zaterdag</th>
+            <th scope="col">Zondag</th>
+        </tr>
+        <tr>
+            <th scope="row">01-01-2022 t/m 08-01-2022</th>
+            <td>Rustdag</td>
+            <td>1,5 uur fietsen</td>
+            <td>1,5 uur krachttraining</td>
+            <td>Rustdag</td>
+            <td>1,5 uur fietsen</td>
+            <td>1,5 uur krachttraining</td>
+            <td>Rustdag</td>
+        </tr>
+        <tr>
+            <th scope="row">09-01-2022 t/m 16-01-2022</th>
+            <td>Rustdag</td>
+            <td>1,5 uur fietsen</td>
+            <td>1,5 uur krachttraining</td>
+            <td>Rustdag</td>
+            <td>1,5 uur fietsen</td>
+            <td>1,5 uur krachttraining</td>
+            <td>Rustdag</td>
+        </tr>
+        <tr>
+            <th scope="row">17-01-2022 t/m 24-01-2022</th>
+            <td>Rustdag</td>
+            <td>1,5 uur fietsen</td>
+            <td>1,5 uur krachttraining</td>
+            <td>Rustdag</td>
+            <td>1,5 uur fietsen</td>
+            <td>1,5 uur krachttraining</td>
+            <td>Rustdag</td>
+        </tr>
+        <tr>
+            <th scope="row">25-01-2022 t/m 01-02-2022</th>
+            <td>Rustdag</td>
+            <td>1,5 uur fietsen</td>
+            <td>1,5 uur krachttraining</td>
+            <td>Rustdag</td>
+            <td>1,5 uur fietsen</td>
+            <td>1,5 uur krachttraining</td>
+            <td>Rustdag</td>
+        </tr>
+    </table>
+```
+
+### Vragen voor Larissa
+
+1. Hoe ziet een trainingsschema eruit?
+2. Hoe denk jij dat een trainingsschema het beste opgebouwd kan zijn om het goed te kunnen lezen met een screen reader?
+3. 
