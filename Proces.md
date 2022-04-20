@@ -70,4 +70,5 @@ Vandaag heb ik wel een kleine opzet gemaakt voor een heel eenvoudig trainingssch
 
 1. Hoe ziet een trainingsschema eruit?
 2. Hoe denk jij dat een trainingsschema het beste opgebouwd kan zijn om het goed te kunnen lezen met een screen reader?
-3. 
+3. Wat zijn de belangrijkste onderdelen uit je trainingsschema (dus de onderdelen waar je gemakkelijk naartoe wilt kunnen navigeren)?
+4. Hoe gebruik je zelf je screen reader, wat zijn je belangrijkste shortcuts?
