@@ -1,0 +1,1 @@
+Om de opdracht goed uit te kunnen voeren, ben ik eerst gaan kijken naar hoe mensen die slecht kunnen zien een screen reader gebruiken. Alleen door dat te begrijpen, kan ik iets gaan ontwerpen wat Larissa goed kan gebruiken.
