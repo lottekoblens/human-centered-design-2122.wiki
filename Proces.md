@@ -86,3 +86,5 @@ De eerste test was eigenlijk grotendeels een kennismaking met Larissa. Ik ben ve
 * Skip-links vindt ze zelf erg fijn
 * H-toets om te kijken hoeveel en welke headers er zijn, i-toets voor de lijsten
 * Ze wilt makkelijk kunnen navigeren
+
+Ze houdt tevens zelf haar voortgang van de trainingen bij in haar notities. Dit is een leuk onderdeel wat ik zou kunnen verwerken in het schema, zodat zij per training overzichtelijk kan bijhouden wat ze heeft gedaan.
