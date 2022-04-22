@@ -72,3 +72,17 @@ Vandaag heb ik wel een kleine opzet gemaakt voor een heel eenvoudig trainingssch
 2. Hoe denk jij dat een trainingsschema het beste opgebouwd kan zijn om het goed te kunnen lezen met een screen reader?
 3. Wat zijn de belangrijkste onderdelen uit je trainingsschema (dus de onderdelen waar je gemakkelijk naartoe wilt kunnen navigeren)?
 4. Hoe gebruik je zelf je screen reader, wat zijn je belangrijkste shortcuts?
+
+### Test 1
+
+De eerste test was eigenlijk grotendeels een kennismaking met Larissa. Ik ben veel over haar te weten gekomen en bepaalde voorkeuren van haar wat ze fijn zou vinden voor het trainingsschema zijn goed aan het licht gekomen. 
+
+* Braille bord (leesregel) gebruikt ze bijna nooit
+* Ze wil niet al 3 maanden verder hebben dat gepland staat wanneer ze krachttraining heeft e.d.  Ze voelt zelf aan wat haar lichaam nodig heeft en daar gaat ze dan ook op trainen.
+* Ze wil snel de info die ze nodig heeft kunnen vinden (ook tijdens een training wat er in die training gedaan moet worden)
+* Ze gebruikt graag de tab-toets
+* Ze vindt het fijn om te weten wanneer ze vrij is
+* Screen reader in het Nederlands
+* Skip-links vindt ze zelf erg fijn
+* H-toets om te kijken hoeveel en welke headers er zijn, i-toets voor de lijsten
+* Ze wilt makkelijk kunnen navigeren
