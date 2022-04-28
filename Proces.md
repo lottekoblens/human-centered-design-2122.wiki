@@ -99,6 +99,12 @@ Verder heb ik de pagina voor de dagen ook voor 1 dag uitgewerkt. Hierop staat wa
 
 Verder heb ik gebruik gemaakt van ```tabindex``` zodat ik ervoor zorg dat alle elementen waarbij ik wil dat ze er naartoe kan navigeren met de tab-toets, dit ook het geval is.
 
+### User scenario
+
+_User scenarios describe in detail what users do on a website and specifically why they do it. A user scenario is like a short story of a person who visits a website witha certain motivation and a specific goal in mind. A good user scenario includes all information that is relevant to the process the user undergoes in order to reach his or her goal, and nothing more._
+
+Larissa
+
 ### Voorbereiding test 2
 
 In deze test wil ik erachter komen of Larissa de navigatie door het trainingsschema prettig vindt. Daarbij ben ik ook erg benieuwd of ze de optie om notities toe te voegen een goede toevoeging vindt of niet. 
