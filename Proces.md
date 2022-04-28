@@ -104,3 +104,5 @@ Verder heb ik gebruik gemaakt van ```tabindex``` zodat ik ervoor zorg dat alle e
 In deze test wil ik erachter komen of Larissa de navigatie door het trainingsschema prettig vindt. Daarbij ben ik ook erg benieuwd of ze de optie om notities toe te voegen een goede toevoeging vindt of niet. 
 
 Het plan voor tijdens de test is om haar het volgende te laten doen: Kijk wat voor training je hebt op 2 juni 2022.
+
+### Test 2
