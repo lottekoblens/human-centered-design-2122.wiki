@@ -122,3 +122,4 @@ Een maand invullen en dan een week kiezen
 - Vandaag en morgen zijn eigenlijk het belangrijkst. Wat ze tijdens een training moet doen, bekijkt ze alleen op de dag zelf. Voor de volgende dag bekijkt ze waar en hoe laat ze ergens moet zijn. (dus ik kan haar bijvoorbeeld laten beginnen op de dag van vandaag)
 - Op de dag pagina kloppen de headings nog niet helemaal
 - Bij textarea nog een label toevoegen
+- Een knop naar de dag van vandaag is ook een goede optie om toe te voegen
