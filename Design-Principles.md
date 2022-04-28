@@ -3,6 +3,8 @@
 ### Study situation
 Hoe gebruikt Larissa haar laptop? Wat zijn haar settings? Welke toetsen gebruikt ze zelf veel? Dat zijn de vragen die ik in mijn hoofd heb gehouden tijdens het maken van het trainingsschema en tijdens het testen.
 
+- Larissa gebruikt een screen reader (JAWS). Hierbij gebruikt ze het liefst de tab-toets en daarbij ook wel de H en I-toetsen om de kijken welke koppen en lijsten er op de pagina zijn. 
+
 ### Ignore conventions
 Zijn conventions/patterns voor Larissa handig? Welke niet, dus welke kun je beter veranderen?
 
