@@ -92,7 +92,7 @@ Ze houdt tevens zelf haar voortgang van de trainingen bij in haar notities. Dit 
 ## Week 2
 
 Deze week ben ik aan de slag gegaan met de opzet van het trainingsschema. Ik heb het schema nu voor 2 maanden uitgewerkt en heb ervoor gekozen om de dagen in een lijst neer te zetten in plaats van in een tabel. Een lijst is namelijk makkelijker voor haar te bekijken, omdat ik daarbij veel ruimte kan toevoegen tussen de elementen van de lijsten zodat zij daar het onderscheid nog tussen zou kunnen zien. 
-Verder heb ik de pagina voor de dagen ook voor 1 dag uitgewerkt. Hierop staat wat voor training ze die dag heeft en heeft ze de optie om notities van die training bij te houden. 
+Verder heb ik de pagina voor de dagen ook voor 1 dag uitgewerkt. Hierop staat wat voor training ze die dag heeft en heeft ze de optie om notities van die training bij te houden. Hetgeen wat zij dan heeft ingevuld, wordt vervolgens dan neergezet op de pagina van die dag. Dit zorgt ervoor dat zij de notities van haar trainingen makkelijker kan terugvinden.
 
 <img src="https://github.com/lottekoblens/human-centered-design-2122/blob/main/public/images/home.png" width="600">
 <img src="https://github.com/lottekoblens/human-centered-design-2122/blob/main/public/images/dag.png" width="600">
