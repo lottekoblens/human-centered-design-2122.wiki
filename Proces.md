@@ -115,8 +115,10 @@ Het plan voor tijdens de test is om haar het volgende te laten doen: Kijk wat vo
 
 Test twee is goed gegaan. Ik heb Larissa gewoon door het schema heen laten gaan zonder dat ik er iets bij vertelde. Ik heb haar het schema zelf laten ontdekken, zoals ze dat normaal ook zou doen met een website. De volgende punten kan ik nog verbeteren:
 
-- Voeg een zoekfunctie toe om naar een specifieke dag te gaan
+- Voeg een zoekfunctie toe om naar een specifieke dag te gaan:
+Een maand invullen en dan een week kiezen
 - Je kan eventueel een optie toevoegen om een maand/jaar te kiezen
 - Als je van een dag terug gaat naar het maandoverzicht dat je focus dan nog op de dag zit waar je net bent geweest
 - Vandaag en morgen zijn eigenlijk het belangrijkst. Wat ze tijdens een training moet doen, bekijkt ze alleen op de dag zelf. Voor de volgende dag bekijkt ze waar en hoe laat ze ergens moet zijn.
 - Op de dag pagina kloppen de headings nog niet helemaal
+- Bij textarea nog een label toevoegen
