@@ -88,3 +88,8 @@ De eerste test was eigenlijk grotendeels een kennismaking met Larissa. Ik ben ve
 * Ze wilt makkelijk kunnen navigeren
 
 Ze houdt tevens zelf haar voortgang van de trainingen bij in haar notities. Dit is een leuk onderdeel wat ik zou kunnen verwerken in het schema, zodat zij per training overzichtelijk kan bijhouden wat ze heeft gedaan.
+
+## Week 2
+
+Deze week ben ik aan de slag gegaan met de opzet van het trainingsschema. Ik heb het schema nu voor 2 maanden uitgewerkt en heb ervoor gekozen om de dagen in een lijst neer te zetten in plaats van in een tabel. Een lijst is namelijk makkelijker voor haar te bekijken, omdat ik daarbij veel ruimte kan toevoegen tussen de elementen van de lijsten zodat zij daar het onderscheid nog tussen zou kunnen zien. 
+Verder heb ik de pagina voor de dagen ook voor 1 dag uitgewerkt. Hierop staat wat voor training ze die dag heeft en heeft ze de optie om notities van die training bij te houden. 
