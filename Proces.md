@@ -119,6 +119,6 @@ Test twee is goed gegaan. Ik heb Larissa gewoon door het schema heen laten gaan 
 Een maand invullen en dan een week kiezen
 - Je kan eventueel een optie toevoegen om een maand/jaar te kiezen
 - Als je van een dag terug gaat naar het maandoverzicht dat je focus dan nog op de dag zit waar je net bent geweest
-- Vandaag en morgen zijn eigenlijk het belangrijkst. Wat ze tijdens een training moet doen, bekijkt ze alleen op de dag zelf. Voor de volgende dag bekijkt ze waar en hoe laat ze ergens moet zijn.
+- Vandaag en morgen zijn eigenlijk het belangrijkst. Wat ze tijdens een training moet doen, bekijkt ze alleen op de dag zelf. Voor de volgende dag bekijkt ze waar en hoe laat ze ergens moet zijn. (dus ik kan haar bijvoorbeeld laten beginnen op de dag van vandaag)
 - Op de dag pagina kloppen de headings nog niet helemaal
 - Bij textarea nog een label toevoegen
