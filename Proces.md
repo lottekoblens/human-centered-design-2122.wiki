@@ -96,3 +96,5 @@ Verder heb ik de pagina voor de dagen ook voor 1 dag uitgewerkt. Hierop staat wa
 
 <img src="https://github.com/lottekoblens/human-centered-design-2122/blob/main/public/images/home.png" width="600">
 <img src="https://github.com/lottekoblens/human-centered-design-2122/blob/main/public/images/dag.png" width="600">
+
+Verder heb ik gebruik gemaakt van ```tabindex``` zodat ik ervoor zorg dat alle elementen waarbij ik wil dat ze er naartoe kan navigeren met de tab-toets, dit ook het geval is.
