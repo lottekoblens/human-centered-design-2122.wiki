@@ -113,7 +113,7 @@ Het plan voor tijdens de test is om haar het volgende te laten doen: Kijk wat vo
 
 ### Test 2
 
-Test twee is goed gegaan. Ik heb Larissa gewoon door het schema heen laten gaan zonder dat ik er iets bij vertelde. Ik heb haar het schema zelf laten ontdekken, zoals ze dat normaal ook zou doen met een website. De volgende punten kan ik nog verbeteren:
+Test twee is goed gegaan. Ik heb Larissa gewoon door het schema heen laten gaan zonder dat ik er iets bij vertelde. Ik heb haar het schema zelf laten ontdekken, zoals ze dat normaal ook zou doen met een website. Wat heel erg fijn was, is dat Larissa eigenlijk uit zichzelf volledig hardop denkt. Hierdoor krijg je goede feedback terug en weet je wat in haar gedachten om gaat bij het gebruik van het schema. De volgende punten kan ik nog verbeteren:
 
 - Voeg een zoekfunctie toe om naar een specifieke dag te gaan:
 Een maand invullen en dan een week kiezen
