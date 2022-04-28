@@ -6,6 +6,8 @@ Hoe gebruikt Larissa haar laptop? Wat zijn haar settings? Welke toetsen gebruikt
 ### Ignore conventions
 Zijn conventions/patterns voor Larissa handig? Welke niet, dus welke kun je beter veranderen?
 
+- Als Larissa op een specifieke pagina zit waar ze naartoe is genavigeerd dan wil ze dan gelijk de content zien en niet eerst weer door de navigatie heen moeten gaan. Daarom zou het een goed idee zijn om bijvoorbeeld op de pagina van een dag de navigatie onderaan de pagina te plaatsen in plaats van bovenaan (hoe het normaal gesproken is).
+
 ### Prioritise identity
 Wat voor persoon is Larissa? (Zodat je de interface daarop kunt aanpassen)
 
