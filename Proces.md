@@ -98,3 +98,9 @@ Verder heb ik de pagina voor de dagen ook voor 1 dag uitgewerkt. Hierop staat wa
 <img src="https://github.com/lottekoblens/human-centered-design-2122/blob/main/public/images/dag.png" width="600">
 
 Verder heb ik gebruik gemaakt van ```tabindex``` zodat ik ervoor zorg dat alle elementen waarbij ik wil dat ze er naartoe kan navigeren met de tab-toets, dit ook het geval is.
+
+### Voorbereiding test 2
+
+In deze test wil ik erachter komen of Larissa de navigatie door het trainingsschema prettig vindt. Daarbij ben ik ook erg benieuwd of ze de optie om notities toe te voegen een goede toevoeging vindt of niet. 
+
+Het plan voor tijdens de test is om haar het volgende te laten doen: Kijk wat voor training je hebt op 2 juni 2022.
