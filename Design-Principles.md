@@ -21,3 +21,5 @@ Wat voor persoon is Larissa? (Zodat je de interface daarop kunt aanpassen)
 - Ondanks dat ze nog maar 1% ziet, ziet Larissa nog wel contouren. Daarbij gebruikt ze als ze ergens soms niet uitkomt de window zoom functie om op deze manier af en toe toch nog dingen stiekem te kunnen lezen. Daarbij is het dus handig als het lettertype op een pagina al groter is.
 
 ### Add nonsense
+
+Idee: hey joh, stap eens op die fiets en begin met je training!
