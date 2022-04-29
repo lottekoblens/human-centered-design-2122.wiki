@@ -6,6 +6,7 @@ Hoe gebruikt Larissa haar laptop? Wat zijn haar settings? Welke toetsen gebruikt
 - Larissa gebruikt een screen reader (JAWS). Hierbij gebruikt ze het liefst de tab-toets en daarbij ook wel de H en I-toetsen om de kijken welke koppen en lijsten er op de pagina zijn. 
 - Om terug te gaan naar de homepagina van de website, voert ze meestal de link van de website opnieuw in in de URL-balk. Ze gaat niet in de navigatie op zoek naar een knop waarmee ze weer terug gaat naar de homepagina.
 - Als Larissa ergens niet uitkomt, gebruikt ze soms de window zoom functie om op deze manier af en toe toch nog dingen stiekem te kunnen lezen. Daarbij is het dus handig als het lettertype op een pagina al groter is zodat ze minder hoeft in te zoomen.
+- Schema van vandaag wil ze het snelst zien.
 
 ### Ignore conventions
 Zijn conventions/patterns voor Larissa handig? Welke niet, dus welke kun je beter veranderen?
