@@ -23,4 +23,4 @@ Wat voor persoon is Larissa? (Zodat je de interface daarop kunt aanpassen)
 
 ### Add nonsense
 
-Idee: hey joh, stap eens op die fiets en begin met je training!
+- Als Larissa een bespreking heeft met haar coach, haar vertellen dat ze deze niet mag skippen en hierbij screen reader soort van laten lachen.
